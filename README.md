@@ -1,30 +1,3 @@
-# arvyax
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-
-
-
-
-
-
-Yeh lo tumhara **fully updated, polished README.md** — screenshots + badges ke sath, ready for GitHub 👇
-
----
-
-```markdown
 # 🌿 ArvyaX Immersive Session App
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-blue)
@@ -59,7 +32,7 @@ ArvyaX is a session-based mobile app where users can explore different ambiences
 ### 🏠 All Ambiences
 ![All Ambiences](assets/screenshots/all_ambiences.jpeg)
 
-### 🎯 Focus Ambience
+### 🎯 Aurora Focus
 ![Aurora Focus](assets/screenshots/aurora_focus.jpeg)
 
 ### 🌊 Calm Ambience
@@ -102,8 +75,7 @@ Home → Details → Session → Reflection → History
 
 ## 🧠 Architecture
 
-```
-
+```bash
 lib/
 ├── data/
 │   ├── models/
@@ -114,22 +86,20 @@ lib/
 │   ├── ambience/
 │   ├── presentation/
 │   ├── journal/
-|    ├── player/
+│   ├── player/
 │
 ├── shared/
 │   ├── widgets/
 │   ├── providers/
-|   ├── routing/
-|   ├── theme/
-|   ├── utils/
-
-```
+│   ├── routing/
+│   ├── theme/
+│   ├── utils/
+````
 
 ### Data Flow
-```
 
+```bash
 Repository → Riverpod (State) → UI
-
 ```
 
 ---
@@ -137,90 +107,84 @@ Repository → Riverpod (State) → UI
 ## 🚀 Getting Started
 
 ### Install dependencies
-```
 
+```bash
 flutter pub get
-
 ```
 
 ### Run app
-```
 
+```bash
 flutter run
-
 ```
 
 ---
 
 ## 📁 Assets Setup
 
-```
-
+```bash
 assets/
 ├── audio/
 ├── images/
 ├── screenshots/
 ├── data/ambiences.json
-
 ```
 
 ### pubspec.yaml
-```
 
+```yaml
 flutter:
-assets:
-- assets/audio/
-- assets/images/
-- assets/screenshots/
-- assets/data/ambiences.json
-
+  assets:
+    - assets/audio/
+    - assets/images/
+    - assets/screenshots/
+    - assets/data/ambiences.json
 ```
 
 ---
 
 ## 🎧 Audio System
 
-- Each ambience uses its own audio file  
-- Loaded from assets  
-- Looping playback  
-- Supports play, pause, seek  
+* Each ambience uses its own audio file
+* Loaded from assets
+* Looping playback
+* Supports play, pause, and seek
 
 ---
 
 ## 💾 Persistence
 
-- Hive used for:
-  - Journal entries  
-  - Session state  
+* Hive is used for:
 
-- Session restores after app restart  
-- Journal history persists  
+  * Journal entries
+  * Session state
+
+* Session restores after app restart
+
+* Journal history persists
 
 ---
 
 ## ⚖️ Tradeoffs & Improvements
 
-- Add smoother animations  
-- Improve background lifecycle handling  
-- Cloud sync for journals  
-- Analytics tracking  
-- Accessibility enhancements  
+* Add smoother animations
+* Improve background lifecycle handling
+* Cloud sync for journals
+* Analytics tracking
+* Accessibility enhancements
 
 ---
 
 ## 📦 Build APK
 
-```
-
+```bash
 flutter build apk --release
-
 ```
 
 Output:
-```
 
+```bash
 build/app/outputs/flutter-apk/app-release.apk
-
 ```
 
 ---
@@ -228,13 +192,16 @@ build/app/outputs/flutter-apk/app-release.apk
 ## 🎯 Final Notes
 
 This project demonstrates:
-- clean architecture  
-- real-time state management  
-- persistent mobile experience  
-- production-level Flutter development  
+
+* Clean architecture
+* Real-time state management
+* Persistent mobile experience
+* Production-level Flutter development
 
 ---
 
-## Developer
-- Haseeb Ur Rehman
+## 👨‍💻 Developer
 
+**Haseeb Ur Rehman**
+
+```
