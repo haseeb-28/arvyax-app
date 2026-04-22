@@ -1,66 +1,86 @@
 # 🌿 ArvyaX Immersive Session App
 
-![Flutter](https://img.shields.io/badge/Flutter-3.x-blue)
-![State Management](https://img.shields.io/badge/State-Riverpod-green)
-![Database](https://img.shields.io/badge/Storage-Hive-yellow)
-![Audio](https://img.shields.io/badge/Audio-just__audio-orange)
-![Platform](https://img.shields.io/badge/Platform-Android-lightgrey)
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-3.x-blue"/>
+  <img src="https://img.shields.io/badge/State-Riverpod-green"/>
+  <img src="https://img.shields.io/badge/Storage-Hive-yellow"/>
+  <img src="https://img.shields.io/badge/Audio-just__audio-orange"/>
+  <img src="https://img.shields.io/badge/Platform-Android-lightgrey"/>
+</p>
 
-A minimal, calm, and immersive Flutter application designed to help users relax, focus, and reflect through guided ambience sessions.
+<p align="center">
+A minimal, calm, and immersive Flutter app for ambience-based sessions, audio playback, and reflection journaling.
+</p>
 
 ---
 
 ## 📖 Overview
 
-ArvyaX is a session-based mobile app where users can explore different ambiences, start a timed audio session, and reflect on their experience through journaling.
+ArvyaX allows users to:
+- explore calming ambiences  
+- run timed audio sessions  
+- reflect through journaling  
+
+Designed with a focus on **clean UX + real-time responsiveness + persistence**.
 
 ---
 
 ## ✨ Features
 
-- 🎧 Ambience Library (JSON-based)
-- ▶️ Session Player (audio + timer + seek)
-- 📱 Mini Player (persistent session control)
+- 🎧 Ambience Library (search + filter)
+- ▶️ Session Player (audio, timer, seek)
+- 📱 Mini Player (persistent control)
 - ✍️ Reflection Journal (mood + text)
-- 📚 Journal History (stored locally)
+- 📚 Journal History (saved locally)
 - 💾 Hive Persistence (session + journal)
 
 ---
 
 ## 📱 Screenshots
 
-### 🏠 All Ambiences
-![All Ambiences](assets/screenshots/all_ambiences.jpeg)
+### 🏠 Explore Ambiences
+<p align="center">
+  <img src="assets/screenshots/all_ambiences.jpeg" width="280"/>
+</p>
 
-### 🎯 Aurora Focus
-![Aurora Focus](assets/screenshots/aurora_focus.jpeg)
+---
 
-### 🌊 Calm Ambience
-![Calm](assets/screenshots/calm_ambience.jpeg)
+### 🎯 Focus & Calm
+<p align="center">
+  <img src="assets/screenshots/aurora_focus.jpeg" width="250"/>
+  <img src="assets/screenshots/calm_ambience.jpeg" width="250"/>
+</p>
 
-### 🧠 Focus Category
-![Focus](assets/screenshots/focus_ambience.jpeg)
+---
 
-### 🌙 Sleep Ambience
-![Sleep](assets/screenshots/sleep_ambience.jpeg)
+### 🌙 Sleep & Reset
+<p align="center">
+  <img src="assets/screenshots/sleep_ambience.jpeg" width="250"/>
+  <img src="assets/screenshots/reset_ambience.jpeg" width="250"/>
+</p>
 
-### 🌲 Reset Ambience
-![Reset](assets/screenshots/reset_ambience.jpeg)
+---
 
 ### 🎧 Session Player
-![Session](assets/screenshots/session.jpeg)
+<p align="center">
+  <img src="assets/screenshots/session.jpeg" width="280"/>
+</p>
 
-### ✍️ Writing Reflection
-![Reflection](assets/screenshots/writing_reflection.jpeg)
+---
 
-### 📚 Reflection History
-![History](assets/screenshots/reflection_history.jpeg)
+### ✍️ Reflection Flow
+<p align="center">
+  <img src="assets/screenshots/writing_reflection.jpeg" width="250"/>
+  <img src="assets/screenshots/reflection_history.jpeg" width="250"/>
+</p>
 
 ---
 
 ## 🔄 App Flow
 
+<p align="center">
 Home → Details → Session → Reflection → History
+</p>
 
 ---
 
@@ -106,21 +126,14 @@ Repository → Riverpod (State) → UI
 
 ## 🚀 Getting Started
 
-### Install dependencies
-
 ```bash
 flutter pub get
-```
-
-### Run app
-
-```bash
 flutter run
 ```
 
 ---
 
-## 📁 Assets Setup
+## 📁 Assets
 
 ```bash
 assets/
@@ -129,8 +142,6 @@ assets/
 ├── screenshots/
 ├── data/ambiences.json
 ```
-
-### pubspec.yaml
 
 ```yaml
 flutter:
@@ -145,33 +156,28 @@ flutter:
 
 ## 🎧 Audio System
 
-* Each ambience uses its own audio file
-* Loaded from assets
-* Looping playback
-* Supports play, pause, and seek
+* Per-ambience audio files
+* Asset-based loading
+* Loop playback
+* Play / Pause / Seek support
 
 ---
 
 ## 💾 Persistence
 
-* Hive is used for:
-
-  * Journal entries
-  * Session state
-
-* Session restores after app restart
-
-* Journal history persists
+* Hive for local storage
+* Session auto-restore
+* Journal history persistence
 
 ---
 
-## ⚖️ Tradeoffs & Improvements
+## ⚖️ Improvements
 
-* Add smoother animations
-* Improve background lifecycle handling
-* Cloud sync for journals
-* Analytics tracking
-* Accessibility enhancements
+* Advanced animations
+* Background lifecycle handling
+* Cloud sync
+* Analytics
+* Accessibility
 
 ---
 
@@ -181,23 +187,6 @@ flutter:
 flutter build apk --release
 ```
 
-Output:
-
-```bash
-build/app/outputs/flutter-apk/app-release.apk
-```
-
----
-
-## 🎯 Final Notes
-
-This project demonstrates:
-
-* Clean architecture
-* Real-time state management
-* Persistent mobile experience
-* Production-level Flutter development
-
 ---
 
 ## 👨‍💻 Developer
@@ -205,3 +194,4 @@ This project demonstrates:
 **Haseeb Ur Rehman**
 
 ```
+
